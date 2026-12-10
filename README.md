@@ -14,7 +14,7 @@ All versions are under [Releases](https://github.com/robert-boulanger/tracemoor/
 
 Builds for Windows and Linux follow.
 
-Tracemoor starts with 30 days of Tracemoor Pro. After that it keeps running as Tracemoor Free. Licenses: [tracemoor.com/pricing](https://tracemoor.com/pricing/). Terms: [tracemoor.com/terms](https://tracemoor.com/terms/).
+Tracemoor runs as Tracemoor Pro for 30 days. After that it asks for a license key. Licenses: [tracemoor.com/pricing](https://tracemoor.com/pricing/). Terms: [tracemoor.com/terms](https://tracemoor.com/terms/).
 
 ## Check a download
 
