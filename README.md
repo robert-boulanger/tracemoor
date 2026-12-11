@@ -11,10 +11,15 @@ All versions are under [Releases](https://github.com/robert-boulanger/tracemoor/
 | File | For |
 |---|---|
 | `Tracemoor-macOS-AppleSilicon.dmg` | Mac with Apple Silicon, signed and notarized by Apple |
+| `Tracemoor-Audit-Vault.zip` | The audit vault of Tracemoor Regulated for Linux, Windows and macOS, with its service files and its own `SHA256SUMS` |
 
 Builds for Windows and Linux follow.
 
-Tracemoor runs as Tracemoor Pro for 30 days. After that it asks for a license key. Licenses: [tracemoor.com/pricing](https://tracemoor.com/pricing/). Terms: [tracemoor.com/terms](https://tracemoor.com/terms/).
+Tracemoor runs as Tracemoor Pro for 30 days. After that it keeps running as Tracemoor Free, and the Pro functions ask for a license key. Licenses: [tracemoor.com/pricing](https://tracemoor.com/pricing/). Terms: [tracemoor.com/terms](https://tracemoor.com/terms/).
+
+## Updates
+
+An installed Tracemoor finds newer versions here: **Help › Check for Updates…** reads `latest.json` of the newest release that is not a pre-release. `latest.json`, `Tracemoor-macOS-AppleSilicon.app.tar.gz` and the `.sig` files of a release serve that check. Tracemoor installs an update only when its signature comes from the key built into Tracemoor and names the announced version.
 
 ## Check a download
 
