@@ -29,6 +29,12 @@ Each release has a `SHA256SUMS.txt`. In the folder with the downloaded files:
 shasum -a 256 -c SHA256SUMS.txt --ignore-missing
 ```
 
-## Questions
+## Questions and problems
 
-Write to support@tracemoor.com. The manual is at [tracemoor.com/manual](https://tracemoor.com/manual/).
+The manual is at [tracemoor.com/manual](https://tracemoor.com/manual/).
+
+Something does not work: **Help › Report Issue…** in Tracemoor opens a [new issue](https://github.com/robert-boulanger/tracemoor/issues/new?template=bug_report.yml) here with version, platform and edition filled in. Issues are public.
+
+With a license or during the trial, **Help › Contact Support…** writes to support@tracemoor.com, also for anything you do not want to post in public.
+
+Security problems: see [SECURITY.md](SECURITY.md).

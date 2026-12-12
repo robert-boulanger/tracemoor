@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Manual
+    url: https://tracemoor.com/manual/
+    about: Most questions about menus, settings and workflows are answered there.
+  - name: Contact Support
+    url: mailto:support@tracemoor.com
+    about: With a license or during the trial. Also for anything you do not want to post in public.
