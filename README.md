@@ -13,10 +13,12 @@ All versions are under [Releases](https://github.com/robert-boulanger/tracemoor/
 | `Tracemoor-macOS-AppleSilicon.dmg` | Mac with Apple Silicon, signed and notarized by Apple |
 | `Tracemoor-Windows-x64-setup.exe` | Windows 10 and 11 on x64 |
 | `Tracemoor-Windows-ARM64-setup.exe` | Windows on ARM64 |
+| `Tracemoor-Linux-x64.deb` | Debian 13 and Ubuntu 24.04 or later on x64 |
 | `Tracemoor-Linux-ARM64.deb` | Debian 13 and Ubuntu 24.04 or later on ARM64 |
+| `Tracemoor-Linux-x64.rpm` | Fedora 39 and RHEL 10 or later on x64 |
 | `Tracemoor-Audit-Vault.zip` | The audit vault of Tracemoor Regulated for Linux, Windows and macOS, with its service files and its own `SHA256SUMS` |
 
-Linux on x64 follows. The Windows setups carry no signature yet; SmartScreen then shows *Windows protected your PC*, and **More info** offers **Run anyway**. [Install Tracemoor](https://tracemoor.com/manual/start/install/) in the manual describes each system.
+The Windows setups carry no signature yet; SmartScreen then shows *Windows protected your PC*, and **More info** offers **Run anyway**. [Install Tracemoor](https://tracemoor.com/manual/start/install/) in the manual describes each system.
 
 Tracemoor runs as Tracemoor Pro for 30 days. After that it keeps running as Tracemoor Free, and the Pro functions ask for a license key. Licenses: [tracemoor.com/pricing](https://tracemoor.com/pricing/). Terms: [tracemoor.com/terms](https://tracemoor.com/terms/).
 
